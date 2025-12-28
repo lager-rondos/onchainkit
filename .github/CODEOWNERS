@@ -1,0 +1,9 @@
+# Default owners
+* @lager-rondos
+
+# Source code
+src/** @lager-rondos
+
+# Tooling and workflows
+.github/** @lager-rondos
+scripts/** @lager-rondos
